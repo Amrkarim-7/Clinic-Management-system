@@ -1,11 +1,3 @@
-# Clinic Management System
-
-Internal clinic management desktop system built with C# and SQL Server.
-
-## Database Scripts
-
-Run scripts inside Database folder in order from 01\_CreateDatabase.sql to 06\_InvoiceQueueFromAppointment.sql.
-
 \# Clinic Management System | نظام إدارة العيادات
 
 
