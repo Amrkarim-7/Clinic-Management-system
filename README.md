@@ -76,37 +76,23 @@ Internal desktop clinic management system built with \*\*C# (.NET)\*\* and \*\*M
 
 
 
-\## How to Run Locally | طريقة التشغيل على الجهاز
+## How to Run Locally | طريقة التشغيل على الجهاز
 
+1. **Database Setup | إعداد قاعدة البيانات:**
 
+Open **SQL Server Management Studio (SSMS)** and execute the scripts inside the `Database/` folder in numerical order (`01_CreateDatabase.sql` through `06_InvoiceQueueFromAppointment.sql`).
 
-1\. \*\*Database Setup | إعداد قاعدة البيانات:\*\*  
+افتح برنامج **SQL Server Management Studio (SSMS)** ونفّذ ملفات السكربت الموجودة داخل مجلد `Database/` بالترتيب الرقمي من `01_CreateDatabase.sql` حتى `06_InvoiceQueueFromAppointment.sql`.
 
-&#x20;  Open \*\*SQL Server Management Studio (SSMS)\*\* and execute the scripts inside the `Database/` folder in numerical order (`01\_CreateDatabase.sql` through `06\_InvoiceQueueFromAppointment.sql`).  
+2. **Run via Terminal / IDE | التشغيل عبر الطرفية أو المحرر:**
 
-&#x20;  افتح برنامج \*\*SQL Server Management Studio (SSMS)\*\* ونفّذ ملفات السكربت الموجودة داخل مجلد `Database/` بالترتيب الرقمي من `01\_CreateDatabase.sql` حتى `06\_InvoiceQueueFromAppointment.sql`.
+Open a terminal (PowerShell, CMD, or VS Code Terminal) inside the project folder containing `ClinicManagement.csproj` and run `dotnet run --project ClinicManagement.csproj` (you can also use a compatible IDE such as VS Code or a modern Visual Studio version).
 
+افتح التيرمنال (PowerShell أو CMD أو تيرمنال VS Code) داخل مجلد المشروع الذي يحتوي على ملف `ClinicManagement.csproj` ونفّذ الأمر `dotnet run --project ClinicManagement.csproj` (ويمكنك أيضاً استخدام محرر متوافق مثل VS Code أو إصدار حديث من Visual Studio).
 
+3. **First-Run Connection Setup | إعداد الاتصال عند التشغيل الأول:**
 
-2\. \*\*Open Solution | فتح المشروع:\*\*  
+On first launch, the **First Run — Database Connection** window opens automatically—enter your SQL Server name, click **Test Connection**, and click **Save** (manual editing of `appsettings.json` is not required for standard setup).
 
-&#x20;  Open `ClinicManagement.sln` in \*\*Visual Studio\*\*.  
-
-&#x20;  افتح ملف `ClinicManagement.sln` باستخدام \*\*Visual Studio\*\*.
-
-
-
-3\. \*\*Connection Settings | إعدادات الاتصال:\*\*  
-
-&#x20;  Configure your local SQL Server connection in `appsettings.json` if needed.  
-
-&#x20;  تأكد من ضبط إعدادات الاتصال بالسيرفر المحلي داخل ملف `appsettings.json` إذا لزم الأمر.
-
-
-
-4\. \*\*Build \& Run | التشغيل:\*\*  
-
-&#x20;  Build and run the project from Visual Studio.  
-
-&#x20;  قم ببناء وتشغيل المشروع من داخل Visual Studio.
+عند التشغيل الأول ستفتح نافذة **التشغيل الأول — الاتصال بقاعدة البيانات** تلقائياً؛ أدخل اسم السيرفر الخاص بك، ثم اضغط **اختبار الاتصال** وبعدها **حفظ** (ولا حاجة لتعديل ملف `appsettings.json` يدوياً في الإعداد العادي).
 
